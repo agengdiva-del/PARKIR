@@ -1,0 +1,6 @@
+{
+  "name": "Parkir Arjawinangun",
+  "description": "Sistem manajemen parkir pintar Arjawinangun dengan tarif otomatis, pembayaran digital QRIS, laporan harian, notifikasi real-time kendaraan keluar, dan dashboard analitik performa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

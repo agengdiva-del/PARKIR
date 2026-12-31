@@ -1,0 +1,16 @@
+{
+  "appId": "id.go.arjawinangun.parkir",
+  "appName": "Parkir Arjawinangun",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0A6440",
+    "buildOptions": {
+      "releaseType": "APK"
+    }
+  }
+}
